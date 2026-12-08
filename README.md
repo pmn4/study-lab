@@ -31,6 +31,8 @@ Then open [http://localhost:8080/](http://localhost:8080/) and [http://localhost
 - `index.html` — hub listing explainers  
 - `css/shared.css` — shared styles  
 - `slope-intercept/` — Algebra I slope-intercept lab (`math.js`, `plane.js`, `app.js`)  
+- `standard-form/` — Algebra I standard form lab (same file pattern)  
+- `scripts/verify-standard-form.mjs` — run `node scripts/verify-standard-form.mjs` to check quiz/practice/generator math  
 - `.nojekyll` — tells GitHub Pages not to run Jekyll  
 
 Explainers use [Preact](https://preactjs.com/) from a pinned CDN (`esm.sh`) only where interactivity needs component state; no npm install or bundler is required.
